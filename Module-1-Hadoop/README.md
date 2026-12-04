@@ -1,27 +1,33 @@
-# Module 1 – Introduction to Big Data Analytics
+# Module 1 – Big Data Analytics Practical Case Studies
 
-## Case Study
-**Retail Data Classification, Quality Assessment and Basic Analytics**
+This module contains the **two case studies specified for BCS714D Module 1**.
 
-The notebook was created for this repository based on the Module 1 syllabus topics: data classification, data characteristics and quality, Big Data characteristics, Big Data Analytics, analytics classification, data warehouses, Hadoop and NoSQL.
+## Main notebook
+- `Module1_Practical_Case_Studies.ipynb` – both programs in one notebook, in sequence.
 
-## Files
-- `Module1_Big_Data_Analytics_Foundations.ipynb` – self-contained practical demonstration using an illustrative retail dataset.
+## Program 1: Online Shopping Website Data
+Classifies customer CSV files as structured data, product review text as unstructured data, and JSON transaction records as semi-structured data. It compares their storage requirements and explains the relative ease of analysis.
 
-## Run
-1. Open the notebook in Google Colab or Jupyter.
-2. Run the cells from top to bottom.
-3. The notebook installs pandas and numpy if needed; no Hadoop cluster or external dataset is required.
+Sample input files:
+- `Program-1-Online-Shopping/customer_details.csv`
+- `Program-1-Online-Shopping/product_reviews.txt`
+- `Program-1-Online-Shopping/transaction_records.json`
 
-## What it demonstrates
-- Structured, semi-structured and unstructured data
-- Data-quality checks: missing values, duplicates, invalid dates and quantities
-- Volume, velocity and variety, with veracity and value as additional considerations
-- Descriptive revenue analysis
-- A simple illustrative trend estimate
-- Basic text-frequency analysis
-- A rule-based stock recommendation
-- The roles of Hadoop, HDFS, YARN, MapReduce, NoSQL, Hive, Pig and Spark
+## Program 2: College Student Database Migration
+Creates a common student dataset, stores it in MySQL and MongoDB, retrieves the records and compares insertion and retrieval.
 
-## Scope note
-The Module 1 material is primarily conceptual. This is a repository-created learning case study to demonstrate those concepts with sample data. The dataset is small and synthetic; it is not a distributed big-data benchmark or a production forecast.
+Sample input file:
+- `Program-2-Student-Database-Migration/students.csv`
+
+## How to run
+1. Open the notebook in Google Colab.
+2. Run cells from top to bottom.
+3. Program 1 creates and reads the example files in the runtime.
+4. Program 2 installs a temporary MySQL server in the Colab runtime. MongoDB operations require a MongoDB Atlas cluster and a connection string entered at the hidden prompt.
+
+## Security and scope
+- All sample records are synthetic.
+- Never paste database credentials into code cells or commit them to GitHub.
+- The MySQL service is temporary to the Colab runtime.
+- The MongoDB connection string is requested interactively and is not saved in the notebook.
+- This practical compares database workflows using a small sample; it is not a performance benchmark.
