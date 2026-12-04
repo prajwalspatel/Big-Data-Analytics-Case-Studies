@@ -1,0 +1,5 @@
+customer_id,name,email,city,loyalty_points
+C101,Aarav,aarav@example.com,Davangere,120
+C102,Ananya,ananya@example.com,Bengaluru,250
+C103,Rohan,rohan@example.com,Mysuru,90
+C104,Meera,meera@example.com,Hubballi,175
