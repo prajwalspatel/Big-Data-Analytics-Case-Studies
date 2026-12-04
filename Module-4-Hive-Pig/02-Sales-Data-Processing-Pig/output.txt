@@ -1,0 +1,4 @@
+(Laptop,55000)
+(Mobile,25000)
+(Monitor,12000)
+(Printer,18000)
