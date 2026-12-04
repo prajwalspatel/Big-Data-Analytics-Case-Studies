@@ -1,40 +1,34 @@
 # Big Data Analytics – Case Studies
 
-This repository contains practical implementations and case studies completed for the **Big Data Analytics** course.
+This public repository contains practical notebooks, sample input data, outputs and execution guides for the **Big Data Analytics (BCS714D)** course.
 
-## Technologies
-- Hadoop and HDFS
-- Apache Hive and HiveQL
-- Apache Pig and Pig Latin
-- MongoDB
-- Apache Spark / PySpark
+## Modules
+
+| Module | Area | Main contents |
+|---|---|---|
+| 1 | Big Data Analytics foundations | Data classification, data quality, Big Data characteristics and basic analytics case study |
+| 2 | Hadoop HDFS and MapReduce | University file storage operations and social-media hashtag analysis |
+| 3 | MongoDB | Library CRUD, student analysis, e-commerce catalog, IoT telemetry and ACID transactions |
+| 4 | Hive/Spark SQL and Pig | Employee salary, sales processing, clickstream ETL, retail warehouse and Pig examples |
+| 5 | Apache Spark | Movie review analysis, page popularity, structured streaming fraud filter and PageRank search |
 
 ## Repository structure
 
-| Module | Area | Contents |
-|---|---|---|
-| Module 1 | Hadoop fundamentals | Practical files to be added |
-| Module 2 | Hadoop ecosystem / MapReduce | Practical files to be added |
-| Module 3 | MongoDB | Practical files to be added |
-| Module 4 | Hive and Pig | Employee salary analysis, sales processing, clickstream ETL, retail data warehouse |
-| Module 5 | Apache Spark | Movie review analysis, page popularity, streaming fraud detection, PageRank search engine |
-
-> The module labels above are an organizational overview. Each practical folder should contain the actual notebook/script, input data, output or screenshots, and its own README. Only implementations that have been run and checked should be described as completed.
+- `Module-1-Hadoop/` – Module 1 foundation case study and guide.
+- `Module-2-MapReduce/` – supplied Module 2 notebook and guide.
+- `Module-3-MongoDB/` – supplied MongoDB notebook and guide.
+- `Module-4-Hive-Pig/` – supplied Spark SQL/Pig notebook, Pig scripts, sample inputs and outputs.
+- `Module-5-Apache-Spark/` – supplied Spark notebook, transaction input CSV and guide.
 
 ## How to use
-1. Open the required module and practical folder.
-2. Read its `README.md` for the objective, requirements, input format, and execution steps.
-3. Open the `.ipynb` notebook in Google Colab or Jupyter, or run the supplied script in the documented environment.
-4. Use the provided input files where applicable and compare the result with the expected output.
+1. Open a module folder.
+2. Read its `README.md` for requirements and run instructions.
+3. Open the `.ipynb` file in Google Colab or Jupyter and run the cells in order.
+4. Use the supplied input files where instructed.
 
-## Practical documentation checklist
-Each practical should include:
-- Source code (`.ipynb`, `.py`, `.pig`, `.hql`, or other relevant file)
-- Input dataset or instructions to obtain/create it
-- Output files or execution screenshots
-- Installation and execution instructions
-- Brief explanation and conclusion
-
-## Notes
-- Colab-based demonstrations may use local execution mode. They should not be described as HDFS- or Kafka-backed deployments unless those services are actually configured and used.
-- Do not upload passwords, API keys, access tokens, or other secrets.
+## Execution and scope notes
+- Module 1 is a repository-created learning case study aligned to the conceptual topics in the Module 1 syllabus. Its sample data is synthetic and small.
+- The Module 2 HDFS notebook falls back to a local-folder simulation when the Hadoop command is unavailable. Its MapReduce demonstration runs in standalone Python mode by default.
+- The Module 4 notebook uses Spark in local mode with Spark SQL/Hive support enabled; it does not set up a separate HiveServer2 service or remote HDFS cluster. Its Pig commands use local mode.
+- The Module 5 streaming example uses a CSV file source and an amount threshold; it is not a Kafka-based deployment.
+- Do not commit passwords, API keys, access tokens or other credentials. MongoDB Atlas credentials are requested interactively.
