@@ -1,0 +1,10 @@
+COUNTS BY SENTIMENT
+
+Sentiment  Total_Reviews
+Negative   4
+Positive   6
+
+Positive Reviews: 6
+Negative Reviews: 4
+
+Captured from the supplied PySpark notebook.

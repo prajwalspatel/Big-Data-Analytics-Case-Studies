@@ -1,0 +1,10 @@
+TOP FIVE PAGES
+
+Page_URL  visits
+/home     7
+/products 6
+/about    2
+/services 2
+/contact  2
+
+Captured from the supplied PySpark notebook. Pages with equal visit counts may appear in a different order because the original notebook sorts only by count.

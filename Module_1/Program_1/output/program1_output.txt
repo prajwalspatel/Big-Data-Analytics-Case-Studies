@@ -1,0 +1,14 @@
+ONLINE SHOPPING WEBSITE DATA ANALYSIS
+Customer CSV records: 4 -> STRUCTURED (fixed rows and columns)
+Transaction JSON records: 3 -> SEMI-STRUCTURED (key-value fields and nested objects)
+Product review text records: 5 -> UNSTRUCTURED (free-form natural language)
+
+STORAGE COMPARISON
+CSV: predictable columns and generally compact tabular records.
+JSON: flexible nested fields; field names and nesting add metadata overhead.
+TXT: simple variable-length text; search and analysis may need extra processing.
+
+EASE OF ANALYSIS
+CSV is generally easiest for tabular analysis because its schema is consistent.
+JSON is machine-readable, but nested fields may need parsing or flattening.
+Free-text reviews are harder to analyze with table queries and may need NLP.

@@ -1,0 +1,5 @@
+[
+  {"book_id": 1, "title": "Wings of Fire", "author": "A.P.J. Abdul Kalam", "price": 250},
+  {"book_id": 2, "title": "The Alchemist", "author": "Paulo Coelho", "price": 300},
+  {"book_id": 3, "title": "India After Gandhi", "author": "Ramachandra Guha", "price": 450}
+]

@@ -1,0 +1,12 @@
+Observed in the supplied notebook using Spark SQL with Hive support enabled (local[*] mode):
+
+Employees earning more than Rs. 50,000:
+emp_id  emp_name  department  salary
+4       Sneha     IT          55000.0
+6       Varsha    IT          65000.0
+1       Arjun     IT          60000.0
+3       Rahul     Finance     75000.0
+
+Total Employees Above 50000: 4
+
+Note: this is the notebook's Spark SQL output. The standalone employee_salary.hql file should be executed in a configured Hive environment to produce a Hive CLI output.

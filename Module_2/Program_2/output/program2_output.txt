@@ -1,0 +1,22 @@
+Captured output from the supplied notebook's local Python MapReduce demonstration:
+
+#tech           5
+#bigdata        3
+#travel         3
+#bengaluru      2
+#coding         2
+#cricket        2
+#food           2
+#foodie         2
+#hadoop         2
+#nature         2
+#photography    2
+#sports         2
+#android        1
+#biryani        1
+#coffee         1
+#college        1
+#datascience    1
+#ipl            1
+
+Most used hashtag: #tech (5 times)

@@ -1,34 +1,77 @@
-# Big Data Analytics – Case Studies
+# Big Data Analytics Laboratory – BDA Assignment
 
-This public repository contains practical notebooks, sample input data, outputs and execution guides for the **Big Data Analytics (BCS714D)** course.
+## Student Details
+- **Course:** B.E. Computer Science and Engineering
+- **Subject:** Big Data Analytics (BDA)
+- **Academic Year:** 2026–2027
 
-## Modules
+## About the Repository
+This repository contains the Big Data Analytics laboratory programs and supplementary case studies. The main module layout follows the structure shown in the instructor's reference repository.
 
-| Module | Area | Main contents |
-|---|---|---|
-| 1 | Big Data Analytics case studies | Online shopping data classification; MySQL-to-MongoDB student database migration |
-| 2 | Hadoop HDFS and MapReduce | University file storage operations and social-media hashtag analysis |
-| 3 | MongoDB | Library CRUD, student analysis, e-commerce catalog, IoT telemetry and ACID transactions |
-| 4 | Hive/Spark SQL and Pig | Employee salary, sales processing, clickstream ETL, retail warehouse and Pig examples |
-| 5 | Apache Spark | Movie review analysis, page popularity, structured streaming fraud filter and PageRank search |
+## Modules and Programs
 
-## Repository structure
+### Module 1 – Data Processing and Classification
+- Program 1: Online Shopping Website Data Classification.
+- Program 2: College Student Database Migration from MySQL to MongoDB.
 
-- `Module-1-Hadoop/` – Module 1 case-study notebook and input data.
-- `Module-2-MapReduce/` – supplied Module 2 notebook and guide.
-- `Module-3-MongoDB/` – supplied MongoDB notebook and guide.
-- `Module-4-Hive-Pig/` – supplied Spark SQL/Pig notebook, Pig scripts, sample inputs and outputs.
-- `Module-5-Apache-Spark/` – supplied Spark notebook, transaction input CSV and guide.
+**Technologies:** Python, MySQL, MongoDB.
 
-## How to use
-1. Open a module folder.
-2. Read its `README.md` for requirements and run instructions.
-3. Open the `.ipynb` file in Google Colab or Jupyter and run the cells in order.
-4. Use the supplied input files where instructed.
+### Module 2 – Hadoop and HDFS
+- Program 1: University Assignment Storage using HDFS.
+- Program 2: Social Media Hashtag Count using MapReduce.
 
-## Execution and scope notes
-- Module 1 contains two repository-created case studies with synthetic sample datasets. MySQL is installed temporarily in the Colab runtime; MongoDB requires a separately configured Atlas cluster.
-- The Module 2 HDFS notebook falls back to a local-folder simulation when the Hadoop command is unavailable. Its MapReduce demonstration runs in standalone Python mode by default.
-- The Module 4 notebook uses Spark in local mode with Spark SQL/Hive support enabled; it does not set up a separate HiveServer2 service or remote HDFS cluster. Its Pig commands use local mode.
-- The Module 5 streaming example uses a CSV file source and an amount threshold; it is not a Kafka-based deployment.
-- Do not commit passwords, API keys, access tokens or other credentials. MongoDB Atlas credentials are requested interactively.
+**Technologies:** Hadoop, HDFS, Python, Hadoop Streaming.
+
+### Module 3 – NoSQL Database and Data Analysis
+- Program 1: Library Management System using MongoDB CRUD Operations.
+- Program 2: Student Performance Analysis using MongoDB.
+
+**Technologies:** MongoDB, Python, PyMongo.
+
+### Module 4 – Hive and Pig
+- Program 1: Employee Salary Analysis using Hive.
+- Program 2: Sales Data Processing using Apache Pig.
+
+**Technologies:** Hadoop, Hive, HiveQL, Apache Pig.
+
+### Module 5 – Apache Spark and PySpark
+- Program 1: Movie Sentiment Analysis using PySpark.
+- Program 2: Page Popularity Analysis using PySpark.
+
+**Technologies:** Apache Spark, PySpark, Python.
+
+## Repository Structure
+
+```text
+BDA_ASSIGNMENT/
+├── Module_1/
+│   ├── Program_1/
+│   │   ├── code/
+│   │   ├── data/
+│   │   ├── output/
+│   │   └── README.txt
+│   └── Program_2/
+├── Module_2/
+├── Module_3/
+├── Module_4/
+├── Module_5/
+├── CASE_STUDIES/
+├── NOTEBOOKS/
+└── README.md
+```
+
+Each program contains its source code, input data, output or execution notes, and a README with setup and run instructions.
+
+## Supplementary Case Studies
+Additional work present in the supplied notebooks is kept separately under `CASE_STUDIES/` so the two required programs in each module remain easy to locate. Original notebooks are preserved under `NOTEBOOKS/`.
+
+## Execution Notes
+- HDFS operations require Hadoop to be configured and running. The supplied Module 2 notebook also demonstrates a clearly labelled local-folder simulation when HDFS is unavailable.
+- The Module 2 hashtag program includes a local Python demonstration and separate Hadoop Streaming mapper/reducer scripts.
+- Module 3 MongoDB programs require MongoDB access. Connection strings are requested securely or read from environment variables; do not commit credentials.
+- Module 4 Program 1 includes a HiveQL script matching the instructor's reference format. The supplied notebook's employee query was demonstrated using Spark SQL with Hive support enabled, not through a separate HiveServer2 service.
+- Module 4 Program 2 uses Apache Pig local mode in the supplied notebook.
+- Module 5 programs use PySpark. The two required programs are kept separate from the additional streaming and PageRank case studies.
+
+## Original Notebooks
+The original supplied notebooks for Modules 1–5 are preserved in `NOTEBOOKS/`. They provide the full practical workflow and retain supplementary work beyond the two main programs.

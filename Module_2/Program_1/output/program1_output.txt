@@ -1,0 +1,10 @@
+NOTE: The supplied Module 2 notebook ran in SIMULATED HDFS (local folder) mode because the hdfs executable was unavailable in that notebook runtime.
+
+The notebook demonstrated:
+- Creating /university/assignments department directories and /university/archive
+- Uploading five sample department assignment files
+- Listing files recursively, reading selected files and checking disk usage
+- Moving a file to the archive and renaming another file
+- Deleting a file and a directory
+
+For actual HDFS execution, use code/hdfs_operations.sh with Hadoop running.
