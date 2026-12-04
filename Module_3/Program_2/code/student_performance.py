@@ -1,22 +1,28 @@
+import csv
 import os
 from getpass import getpass
+from pathlib import Path
 import certifi
 from pymongo import MongoClient
+
+BASE_DIR = Path(__file__).resolve().parents[1]
+DATA_FILE = BASE_DIR / "data" / "students.csv"
 
 uri = os.getenv("MONGODB_URI") or getpass("Enter MongoDB connection URI: ")
 client = MongoClient(uri, tlsCAFile=certifi.where(), serverSelectionTimeoutMS=20000)
 client.admin.command("ping")
 
+with DATA_FILE.open(newline="", encoding="utf-8") as f:
+    rows = list(csv.DictReader(f))
+
+student_records = [
+    {"name": row["name"], "marks": int(row["marks"])}
+    for row in rows
+]
+
 students = client["CollegeDB"]["Student"]
 students.delete_many({})
-
-students.insert_many([
-    {"name": "Arjun", "marks": 95},
-    {"name": "Ananya", "marks": 92},
-    {"name": "Priya", "marks": 88},
-    {"name": "Rahul", "marks": 75},
-    {"name": "Sneha", "marks": 68}
-])
+students.insert_many(student_records)
 
 print("1. Student records inserted successfully.")
 print("\n2. All student records:")
