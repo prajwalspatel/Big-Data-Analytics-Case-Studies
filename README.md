@@ -63,7 +63,8 @@ BDA_ASSIGNMENT/
 Each program contains its source code, input data, output or execution notes, and a README with setup and run instructions.
 
 ## Supplementary Case Studies
-Additional work present in the supplied notebooks is kept separately under `CASE_STUDIES/` so the two required programs in each module remain easy to locate:
+Additional work is kept separately under `CASE_STUDIES/` so the two required programs in each module remain easy to locate:
+- Module 2: Telecom Call Detail Record (CDR) dropped-call analysis using Hadoop Streaming.
 - Module 3: additional MongoDB programs (e-commerce catalog, IoT telemetry and multi-document transactions).
 - Module 4: financial clickstream ETL and enterprise retail data warehouse.
 - Module 5: streaming fraud detection and an intelligent search engine using PageRank.
