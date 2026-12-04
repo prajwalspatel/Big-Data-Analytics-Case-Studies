@@ -1,20 +1,23 @@
+import json
 import os
 from getpass import getpass
+from pathlib import Path
 import certifi
 from pymongo import MongoClient
+
+BASE_DIR = Path(__file__).resolve().parents[1]
+DATA_FILE = BASE_DIR / "data" / "books.json"
 
 uri = os.getenv("MONGODB_URI") or getpass("Enter MongoDB connection URI: ")
 client = MongoClient(uri, tlsCAFile=certifi.where(), serverSelectionTimeoutMS=20000)
 client.admin.command("ping")
 
+with DATA_FILE.open(encoding="utf-8") as f:
+    book_records = json.load(f)
+
 books = client["LibraryDB"]["Books"]
 books.delete_many({})
-
-books.insert_many([
-    {"book_id": 1, "title": "Wings of Fire", "author": "A.P.J. Abdul Kalam", "price": 250},
-    {"book_id": 2, "title": "The Alchemist", "author": "Paulo Coelho", "price": 300},
-    {"book_id": 3, "title": "India After Gandhi", "author": "Ramachandra Guha", "price": 450}
-])
+books.insert_many(book_records)
 
 print("1. Books inserted successfully.")
 print("\n2. All books:")
