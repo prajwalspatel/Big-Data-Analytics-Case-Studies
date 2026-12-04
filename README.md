@@ -20,7 +20,7 @@ This repository contains the Big Data Analytics laboratory programs and suppleme
 - Program 1: University Assignment Storage using HDFS.
 - Program 2: Social Media Hashtag Count using MapReduce.
 
-**Technologies:** Hadoop, HDFS, Python, Hadoop Streaming.
+**Technologies:** Hadoop, HDFS, Java, Python, MapReduce, Hadoop Streaming.
 
 ### Module 3 – NoSQL Database and Data Analysis
 - Program 1: Library Management System using MongoDB CRUD Operations.
@@ -63,11 +63,16 @@ BDA_ASSIGNMENT/
 Each program contains its source code, input data, output or execution notes, and a README with setup and run instructions.
 
 ## Supplementary Case Studies
-Additional work present in the supplied notebooks is kept separately under `CASE_STUDIES/` so the two required programs in each module remain easy to locate. Original notebooks are preserved under `NOTEBOOKS/`.
+Additional work present in the supplied notebooks is kept separately under `CASE_STUDIES/` so the two required programs in each module remain easy to locate:
+- Module 3: additional MongoDB programs (e-commerce catalog, IoT telemetry and multi-document transactions).
+- Module 4: financial clickstream ETL and enterprise retail data warehouse.
+- Module 5: streaming fraud detection and an intelligent search engine using PageRank.
+
+See each module subfolder for scope and notebook references.
 
 ## Execution Notes
 - HDFS operations require Hadoop to be configured and running. The supplied Module 2 notebook also demonstrates a clearly labelled local-folder simulation when HDFS is unavailable.
-- The Module 2 hashtag program includes a local Python demonstration and separate Hadoop Streaming mapper/reducer scripts.
+- The Module 2 hashtag program includes a local Python demonstration, a Hadoop Java MapReduce source file and Hadoop Streaming mapper/reducer scripts. The Java job must be compiled with the Hadoop classpath before running.
 - Module 3 MongoDB programs require MongoDB access. Connection strings are requested securely or read from environment variables; do not commit credentials.
 - Module 4 Program 1 includes a HiveQL script matching the instructor's reference format. The supplied notebook's employee query was demonstrated using Spark SQL with Hive support enabled, not through a separate HiveServer2 service.
 - Module 4 Program 2 uses Apache Pig local mode in the supplied notebook.
