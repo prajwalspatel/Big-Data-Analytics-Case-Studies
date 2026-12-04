@@ -1,22 +1,26 @@
 Program 2: Social Media Hashtag Count using MapReduce
 
 Aim:
-Count hashtags in social media posts using Map, Combine, Shuffle/Sort and Reduce steps.
+Count hashtags in social media posts with Map, Combine, Shuffle/Sort and Reduce.
 
 Files:
-- code/hashtag_count.py: local demonstration matching the supplied notebook
-- code/mapper.py and code/reducer.py: Hadoop Streaming-compatible mapper/reducer
+- code/HashtagCount.java: Hadoop Java MapReduce implementation.
+- code/hashtag_count.py: local Python demonstration matching the supplied notebook.
+- code/mapper.py and code/reducer.py: Hadoop Streaming-compatible Python mapper/reducer.
 - data/posts.txt
 - output/program2_output.txt
+
+Hadoop Java MapReduce execution (Hadoop must be running):
+mkdir -p build
+javac -classpath "$(hadoop classpath)" -d build code/HashtagCount.java
+jar -cvf code/hashtagcount.jar -C build .
+hdfs dfs -mkdir -p /hashtag_input
+hdfs dfs -put -f data/posts.txt /hashtag_input/
+hdfs dfs -rm -r -f /hashtag_output
+hadoop jar code/hashtagcount.jar HashtagCount /hashtag_input /hashtag_output
+hdfs dfs -cat /hashtag_output/part-r-00000
 
 Local demonstration:
 python3 code/hashtag_count.py
 
-Hadoop Streaming:
-Upload data/posts.txt to HDFS, locate the hadoop-streaming JAR, then submit the mapper/reducer scripts. Example commands:
-hdfs dfs -mkdir -p /hashtag_input
-hdfs dfs -put -f data/posts.txt /hashtag_input/
-hdfs dfs -rm -r -f /hashtag_output
-hadoop jar "$HADOOP_HOME/share/hadoop/tools/lib/hadoop-streaming-*.jar" -files code/mapper.py,code/reducer.py -mapper "python3 mapper.py" -reducer "python3 reducer.py" -input /hashtag_input -output /hashtag_output
-
-The notebook's captured output is from the Python local MapReduce demonstration. The Streaming command is provided as a Hadoop execution path and must be run in a configured Hadoop environment.
+The supplied notebook's captured output is from the Python local MapReduce demonstration. The Java Hadoop job and Streaming mapper/reducer source are included as Hadoop-native execution options; compile/run them in the configured Hadoop environment to capture cluster output.
