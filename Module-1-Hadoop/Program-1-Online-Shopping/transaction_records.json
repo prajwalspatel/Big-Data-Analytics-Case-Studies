@@ -1,0 +1,29 @@
+[
+  {
+    "transaction_id": "T9001",
+    "customer_id": "C101",
+    "date": "2026-11-20",
+    "amount": 52000,
+    "payment": {"method": "UPI", "status": "SUCCESS"},
+    "items": [{"product_id": "P01", "name": "Laptop", "quantity": 1}]
+  },
+  {
+    "transaction_id": "T9002",
+    "customer_id": "C102",
+    "date": "2026-11-21",
+    "amount": 18000,
+    "payment": {"method": "CARD", "status": "SUCCESS"},
+    "items": [
+      {"product_id": "P02", "name": "Phone", "quantity": 1},
+      {"product_id": "P04", "name": "Case", "quantity": 2}
+    ]
+  },
+  {
+    "transaction_id": "T9003",
+    "customer_id": "C103",
+    "date": "2026-11-22",
+    "amount": 3000,
+    "payment": {"method": "WALLET", "status": "PENDING"},
+    "items": [{"product_id": "P03", "name": "Headphones", "quantity": 1}]
+  }
+]
